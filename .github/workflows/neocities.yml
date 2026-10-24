@@ -1,9 +1,17 @@
 name: Deploy to neocities
 
+# Run on changes to master
 on:
   push:
     branches:
-      - master # double-check if your branch is 'master' or 'main'
+      - main # Note: Change this to 'main' if your repository's default branch is main
+
+env:
+  FORCE_COLOR: 1
+
+concurrency:
+  group: deploy-to-neocities
+  cancel-in-progress: true
 
 jobs:
   deploy:
@@ -12,9 +20,13 @@ jobs:
     steps:
     - uses: actions/checkout@v4
 
+    # Direct deployment without any npm build steps
     - name: Deploy to neocities
       uses: bcomnes/deploy-to-neocities@v3
       with:
         api_key: ${{ secrets.NEOCITIES_API_TOKEN }}
         cleanup: true
-        dist_dir: . # Use '.' if your files are sitting directly in your main repository folder
+        dist_dir: . # This uploads everything from your main repository folder
+        protected_files: 'dropbox/*'
+        neocities_supporter: true 
+        preview_before_deploy: true
