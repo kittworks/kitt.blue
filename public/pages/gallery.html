@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <script src="../script.js"></script>
+    <link rel="stylesheet" href="../lightbox.css">
+    <link rel="stylesheet" href="../styles.css">
+<!----on pages where you want to have a gallery, 
+PLEASE make sure you include the lightbox stylesheet.
+usually you would link the lightbox js seperately too
+but i put the lightbox code in the main script.js because it made
+loading the gallery page better
+----->
+</head>
+<body>
+
+<div class="box">
+
+    <div id="header"></div>
+    <div class="box-content">
+    <div id="sidenav"></div>
+        <div class="content">
+            
+
+            <h1>Gallery</h1>
+            <div class="gallery-nav">
+                <a href="../pages/art/2026.html"><button>2026</button></a>
+                <a href="../pages/art/2025.html"><button>2025</button></a>
+                <a href="../pages/art/2024.html"><button>2024</button></a>
+                <a href="../pages/art/2023.html"><button>2023</button></a>
+                <a href="../pages/art/2022.html"><button>2022</button></a>
+                <a href="../pages/art/2021.html"><button>2021</button></a>
+                <a href="../pages/art/2020.html"><button>2020</button></a>
+                <a href="../pages/art/2019.html"><button>2019</button></a>
+                <a href="../pages/art/2018.html"><button>2018</button></a>
+            </div>
+            <p>Welcome to the art gallery! Select a year to look around!</p>
+            <p>It is powered by <a href="https://github.com/lokesh/lightbox2/releases/tag/v2.12.0">this version of lightbox!</a></p>
+                <div class="gallery-container">
+                <!------this is the gallery- change the image paths to your images. 
+                there are two paths, one for the thumbnail and one for the full image. for the thumbnail, 
+                you can put a compressed version of the image if you want! - this helps with loading
+                large galleries much faster! :) ------>
+
+                <!--------------------
+                let me break it down here:
+                <a href="../img/gallery/1.jpg" data-lightbox="1"> <--- THAT is the full image
+                <img class="thumbnail" src="../img/gallery/1.jpg"></a> <---THAT part is the thumbnail!                
+                ---------------------------->
+         </div>
+    </div>
+</div>
+
+</body>
+</html>

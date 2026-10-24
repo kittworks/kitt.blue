@@ -1,0 +1,259 @@
+/* I am an amateur.
+some of this stuff I do not know why it works. 
+but it works.
+please feel free to edit literally anything in here as you please.
+when i want to figure out how something works, i like to delete
+parts of it at a time and see what changes. 
+I reccomend you do that too.
+also, this is best optimized for computers, but i tried my best
+to optimize it for mobile, too.
+*/
+
+:root {
+  font-size: 100%; 
+}
+body {
+  font-size: 1rem; 
+}
+h1 { font-size:2rem;}
+h2 { font-size:1.5rem; }
+p  { font-size: 1rem; }
+
+::selection {
+  background-color:#323334; 
+  color:#9fa7af;            
+}
+
+
+
+body {
+    background-image: url('/img/graphics/bg2.gif');
+}
+.box {
+  display: flex;
+  flex-direction: column; /* <---- this makes it so everything 
+  is nicely stacked in the right place. idk why it works but it does*/
+  height: 90vh; /*i'm a big fan of floating box website designs, 
+  that's why the height & width is static. 
+  the vh/vw is viewport height/width, it basically calculated the size
+  based on the size of your browser window :) */
+  width: 50vw;
+  margin: 0 auto;
+}
+.box-content {
+  display: flex; 
+  flex: 1;
+}
+
+.header {
+  height: 60px;
+  color: white;
+  display: flex;
+  padding: 0 20px;
+  margin-top: 50px;
+  align-items: center;
+}
+.menu {
+  margin-left: auto;
+  width: 20px;
+  aspect-ratio: 1/1;
+  display: none;
+}
+#sidenav-content {
+  width: 7vw;
+  height: 75vh;
+  color: white;
+  padding: 5px;
+  margin: 2px;
+  overflow: scroll;
+  overflow-x: hidden;
+}
+.eightyeightthirtyone {
+  display: flex;
+  flex-direction: column;
+  width: 7vw;
+}
+.content {
+  flex: 1;
+  background-color: rgba(0, 0, 0, 0.41);
+  padding: 20px;
+  overflow-y: scroll;
+  margin: 5px;
+  border: solid white 1px;
+  color: white;
+  height: 70vh;
+  max-width: 100%;
+}
+
+button {
+  background-image: linear-gradient(to bottom, #323334, #45484b);
+  color: white;
+  border: solid white 1px;
+  padding: 2px;
+  text-align: center;
+  display: inline-block;
+  font-size: 8px;
+  font-family: 'Times New Roman', serif;
+  margin: 2px;
+  cursor: pointer;
+  width: 7vw;
+  overflow:hidden;
+  font-size: clamp(0.25rem, 1vw, 2rem); 
+}
+
+button:hover {
+  background-image: linear-gradient(to bottom, #45484b, #323334);
+  transform: scale(1.05);
+  box-shadow: 0 0 20px 5px white; 
+}
+/* =========================
+   ========================= */
+   
+.image {
+    max-width: 80%;
+  display: flex;
+  margin: 10px;
+
+}
+.image-2 {
+    max-width: 15vw;
+    display: flex;
+    float: left;
+    margin: 10px;
+    border: solid white;
+}
+
+   /* =========================
+   ========================= */
+
+.status {
+    width: 35vw;
+    height: auto;
+    padding: 1px;
+    overflow-y: scroll;
+    
+}
+
+.status-item {
+    background-color: #5c5c5c6c;
+    border: solid  #5c5c5c;
+
+    width: auto;
+    min-height: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+    margin-left: 60px;
+}
+
+.pfp {
+    float: left;
+    max-height: 100%;
+    max-width: 50px;
+    display: flex;
+    border: solid  #5c5c5c;
+}
+.image-2 {
+    max-width: 25%;
+    display: flex;
+    float: left;
+    margin: 10px;
+    border: solid white;
+}
+.emote {
+    
+    max-width: 20px;
+}
+
+/* ---------------- */
+
+@media screen and (max-width: 768px) {
+
+:root {
+  font-size: 100%; 
+}
+body {
+  font-size: 1rem; 
+}
+h1 { font-size:2rem;}
+h2 { font-size:1.5rem; }
+p  { font-size: 1rem; }
+
+.box {
+  display: flex;
+  flex-direction: column;
+  height: 100vh; 
+  margin: 0 auto;
+}
+.box-content {
+  display: flex; 
+  flex: 1;
+  height: 100vh;
+}
+
+.header {
+  height: 10vh;
+  display: flex;
+  align-items: center;
+  margin-top: 0px;
+}
+.menu {
+  display:flex;
+  margin-left: auto;
+  width: 20px;
+  aspect-ratio: 1/1;
+  
+}
+.mobile-hidden {
+  display: none;
+}
+#sidenav-content {
+    position: fixed;
+    top: 10vh; 
+    left: 0;
+    min-width: 100vw; 
+    min-height: 100vh;
+    z-index: 999;
+    box-sizing: border-box;
+    overflow: scroll;
+}
+.eightyeightthirtyone {
+  display: none;
+}
+button {
+
+  text-align: center;
+  display: flex;
+  font-size: 1.2rem;
+  font-family: 'Times New Roman', serif;
+  cursor: pointer;
+  width: 90%;
+  overflow:hidden;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+.content {
+  flex: 1;
+  padding: 20px;
+  overflow-y: scroll;
+  margin: 5px;
+  height: 100vh;
+}
+.status {
+    width: 100vw;
+    height: auto;
+    padding: 1px;
+    overflow-y: scroll;
+    
+}
+.status-item {
+
+    width: 70vw;
+    min-height: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+    margin-left: 60px;
+}
+}
+
