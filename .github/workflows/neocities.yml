@@ -26,7 +26,7 @@ jobs:
       with:
         api_key: ${{ secrets.NEOCITIES_API_TOKEN }}
         cleanup: true
-        dist_dir: . # This uploads everything from your main repository folder
+        dist_dir: public # This uploads everything from your main repository folder
         protected_files: 'dropbox/*'
         neocities_supporter: true 
         preview_before_deploy: true
